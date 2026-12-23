@@ -2428,7 +2428,7 @@ function drawMap() {
 const IAP_ITEMS = [
   { id: 'starcandy_500', amount: 500, label: '별사탕 한 줌', tag: '' },
   { id: 'starcandy_1500', amount: 1500, label: '별사탕 한 봉지', tag: '+20% 보너스' },
-  { id: 'starcandy_4000', amount: 4000, label: '별사탕 한 상자', tag: '+35% 보너스' },
+  { id: 'starcandy_4000', amount: 4600, label: '별사탕 한 상자', tag: '+60% 보너스' },
 ];
 const IAP_METHOD = 'https://store.microsoft.com/billing';
 const iap = { svc: null, ready: false, details: {}, busy: false, err: '', loading: false, lastTry: 0 };
