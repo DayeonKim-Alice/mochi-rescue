@@ -1,0 +1,20 @@
+{
+  "name": "모찌의 구출 대작전!",
+  "short_name": "모찌 구출작전",
+  "description": "사라진 부모님을 찾아, 세뇌된 이웃들을 피해 달리며 약으로 구해 내는 모찌의 러너 액션 게임",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#ffe4f0",
+  "theme_color": "#ffb3d1",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
